@@ -7,6 +7,8 @@ This project simulates a satirical dowry estimation system where users input per
 It is a logic-based project developed to improve skills in form handling, conditional logic, and dynamic UI updates.
 
 ---
+## LIVE LINK
+**Live Demo:** [https://dazzling-daifuku-0e4fa2.netlify.app/](https://dazzling-daifuku-0e4fa2.netlify.app/)
 
 ## 🚀 Features
 - Structured form with multiple input fields
